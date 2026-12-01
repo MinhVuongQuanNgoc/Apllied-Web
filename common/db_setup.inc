@@ -142,7 +142,7 @@ if (!function_exists('pa_ensure_database')) {
         if (!$had) {
             $insert('about', ['member_name', 'part_1', 'part_2'], [
                 ["Le Anh", "index page","move common element into inc files, job search"],
-                ["Nguyen Ngoc Duong", "apply page, input validation","upgrade apply page"],
+                ["Nguyen Ngoc Duong", "apply page, input validation","server validate and database"],
                 ["Vuong Quan Ngoc Minh", "about page","login, managed page, table auto script"],
                 ["Tran An Nguyen", "jobs page","smartcity_db.sql and settings.php"]
             ]);
