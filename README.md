@@ -19,4 +19,3 @@ Quick introduction for the second part of the project
 - **Manage page for admin**
 `To access it change the address to 'http://localhost/Apllied-Web/manage.php' You will be redirect to login.php`
 `Username/Password for login.php is admin/admin`
-
